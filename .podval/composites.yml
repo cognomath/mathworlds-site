@@ -1,0 +1,7 @@
+repo: cognomath/mathworlds-site
+self: CognoMath/mathworlds-site
+includes:
+  - repo: dubinsky/podval-gradle
+    path: Podval/podval-gradle
+  - repo: dubinsky/site-publisher
+    path: Podval/site-publisher
